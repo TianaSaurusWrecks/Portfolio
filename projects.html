@@ -49,6 +49,165 @@
             <h2>My Projects</h2>
             <p>I love spending time on projects and I always have at least one that I'm working on. Whether it's small and simple or something more complex, I always learn something new and enjoy myself along the way.</p>
 
+            <!-- full stack -->
+             <section id="featured-projects">
+
+                <!-- Bob's Garage -->
+                 <article class="featured-project" id="bobs-garage">
+                    <div class="featured-project-info">
+                        <h3>Bob's Garage</h3>
+                        <p class="project-type">Full Stack Web App with Admin Dashboard that allows authorised users to manage website content without needing direct database access, SQL, or coding knowledge.</p>
+                        <p>React frontend, Express REST API, and MySQL database.</p>
+
+                                             
+                    
+
+                    <!-- images carousel -->
+                     <div class="project-gallery" id="bobs-garage-gallery">
+                        <div class="gallery-carousel">
+                            <button class="gallery-arrow gallery-prev"
+                            type="button"
+                            aria-label="Previous image">
+                                <i class="fa-solid fa-chevron-left"></i>
+                            </button>
+
+                            <div class="gallery-images">
+
+                                                              
+                                <img class="gallery-side side-two"src="Images/Bob404_.png" alt="Bob's 404 page">
+
+                                <img class="gallery-side side-one" src="Images/BobAbout.png" alt="Bob's garage about page">
+
+                                <figure class="gallery-main">
+                                    <img 
+                                    src="Images/BobHome.png" 
+                                    alt="Bob's Garage Homepage"
+                                    class="main-gallery-image">
+                                    <figcaption class="gallery-caption">Homepage</figcaption>
+                                </figure>
+
+                                <img class="gallery-side side-three" src="Images/BobServicesLight.png" alt="Bob's Garage Services Page">
+
+                                <img class="gallery-side side-four" src="Images/BobAdminServices.png" alt="Bob's garage admin page">
+
+                               
+                                                                                         
+                            </div>
+                            
+                            <button class="gallery-arrow gallery-next"
+                            type="button"
+                            aria-label="Next image">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+
+                     </div>
+
+                     <p class="gallery-counter">1 / 8</p>
+                </div>
+
+                  <h4>Key Features:</h4>
+                        <ul>
+                            
+                            <li>Admin dashboard</li>
+                            <li>Services, staff & image management</li>
+                            <li>User registration and login</li>
+                            <li>Customer favourites and preferences</li>
+                            <li>JWT authentication and role-based authorisation</li>
+                            
+                        </ul>
+                        <h4>Technologies Used:</h4>
+                         <div class="project-technologies">
+                            <span>React</span>
+                            <span>JavaScript</span>
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>MySQL</span>
+                            <span>JWT</span>
+                            <span>bcrypt</span>
+                            <span>Joi</span>
+                            <span>Vercel Blob</span>
+                            
+                            <div class="project-button-container">
+                                <a href="https://bobs-garage-client-five.vercel.app/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="project-live-button">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                        View Live Project
+                                </a>
+                            </div>
+                        </div>               
+                
+                 </article>
+
+               
+                <!-- Timbertop-->
+                <article class="featured-project" id="timbertop">
+                    <div class="featured-project-info">
+                        <h3>Timbertop United</h3>
+                        <p class="project-type">Full Stack E-commerce Web Application</p>
+
+                        <div class="project-video">
+                            <video 
+                                autoplay
+                                muted
+                                loop
+                                playsinline
+                                disablepictureinpicture
+                                controlslist="nodownload nofullscreen noremoteplayback" 
+                                preload="metadata"
+                                poster="Images/timbertophomestill.png">
+                                <source src="Images/Timbertop.webm"
+                                        type="video/webm">
+                                Your browser does not support the video tag.
+                        
+                            </video>
+                            <img class="video-fallback"
+                            src="Images/timbertophomestill.png"
+                            alt="Preview of the Timbertop United Homepage">
+                            
+                        </div>
+
+
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>Product browsing and category navigation</li>
+                            <li>Shopping cart functionality</li>
+                            <li>User registration and login</li>
+                            <li>JWT authentication and role-based authorisation</li>
+                            <li>Admin dashboard and product management</li>
+                        </ul>
+                        <h4>Technologies Used:</h4>
+                         <div class="project-technologies">
+                            <span>React</span>
+                            <span>Vite</span>
+                            <span>JavaScript</span>
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>Firebase</span>
+                            <span>JWT</span>
+                            <span>bcrypt</span>
+                            <span>Cloudinary</span>
+
+                            <div class="project-button-container">
+                                <a href="https://timbertop-shop.vercel.app/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="project-live-button">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                        View Live Project
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </article>
+
+
+
+             </section>
+      
+
             <div class="projects-grid">
             
             
@@ -107,7 +266,112 @@
         </div>
      </footer>
 
+      <script>
+        document.querySelectorAll('.project-video video').forEach(video => {
+            const fallback = video.parentElement.querySelector('.video-fallback');
+
+            video.addEventListener('error', () => {
+                video.style.display = 'none';
+                fallback.style.display = 'block';
+            });
+        });
+    </script>
+
+    <script>
+        const gallery = document.querySelector('#bobs-garage-gallery');
+
+        if (gallery) {
+            const screenshots = [
+                {
+                    src: 'Images/BobHome.png',
+                    caption: 'Homepage'
+                },
+                {
+                    src: 'Images/BobAbout.png',
+                    caption: 'About Page'
+                },
+                
+                {
+                    src: 'Images/BobServicesLight.png',
+                    caption: 'Services page Light Mode'
+                },
+                {
+                    src: 'Images/ServicesDark.png',
+                    caption: 'Services page Dark Mode'
+                },
+                {
+                    src: 'Images/BobAdminServices.png',
+                    caption: 'Admin Services Page'
+                },
+                {
+                    src: 'Images/BobAdminStaff.png',
+                    caption: 'Admin Staff Page'
+                },
+               
+                {
+                    src: 'Images/BobLogin.png',
+                    caption: 'Login Page'
+                },
+                {
+                    src: 'Images/Bob404_.png',
+                    caption: '404 Page'
+                }
+            ];
+
+            let currentIndex = 0;
+
+            const mainImage = gallery.querySelector('.main-gallery-image');
+            const caption = gallery.querySelector('.gallery-caption');
+            const counter = gallery.querySelector('.gallery-counter');
+
+            const sideImages = [
+                gallery.querySelector('.side-one'),
+                gallery.querySelector('.side-two'),
+                gallery.querySelector('.side-three'),
+                gallery.querySelector('.side-four'),
+            ];
+
+            function updateGallery() {
+                const total = screenshots.length;
+
+                // update the main image and caption
+                const current = screenshots[currentIndex];
+
+                mainImage.src = current.src;
+                mainImage.alt = current.caption;
+                caption.textContent = current.caption;
+
+                // update the four side images
+                const offsets = [-2, -1, 1, 2];
+
+                sideImages.forEach((image, i) => {
+
+                    const index = (currentIndex + offsets[i] + total) % total;
+                    image.src = screenshots[index].src;
+                    image.alt = screenshots[index].caption;
+                });
+                counter.textContent = `${currentIndex + 1} / ${total}`;
+            }
+
+            gallery.querySelector('.gallery-prev').addEventListener('click', () => {
+                currentIndex = (currentIndex - 1 + screenshots.length) % screenshots.length;
+                updateGallery();
+            });
+
+            gallery.querySelector('.gallery-next').addEventListener('click', () => {
+                currentIndex = (currentIndex + 1) % screenshots.length;
+                updateGallery();
+            });
+
+            updateGallery();
+
+        }
+
+    </script>
 
 
 </body>
+
 </html>
+
+
